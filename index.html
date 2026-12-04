@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №4 — Тірський Данило, ІО-45, варіант 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1 -->
+  <h1 id="el-1">Тірський Данило Олександрович</h1>
+  <!-- 2 -->
+  <p id="el-2">Група: ІО-45, Варіант: 4</p>
+  <!-- 3 -->
+  <p id="el-3">Місце народження: м. Київ</p>
+  <!-- 4 -->
+  <p id="el-4">Освіта: КПІ ім. Ігоря Сікорського</p>
+  <!-- 5-й елемент: пошук через getElementById() -->
+  <p id="target-id">Хобі та інтереси: програмування, веброзробка, спорт</p>
+  <!-- 6-й елемент: пошук через querySelector() -->
+  <p class="target-qs">Улюблені фільми та книги: наукова фантастика, технології</p>
+
+  <div class="gallery-block">
+    <div id="image-container">
+      <img id="main-image" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Пейзаж">
+    </div>
+
+    <div class="controls">
+      <button type="button" id="btn-add">Додати</button>
+      <button type="button" id="btn-zoom-in">Збільшити</button>
+      <button type="button" id="btn-zoom-out">Зменшити</button>
+      <button type="button" id="btn-remove">Видалити</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
