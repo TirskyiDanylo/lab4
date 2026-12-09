@@ -3,27 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Лабораторна робота №4 — Тірський Данило, ІО-45, варіант 4</title>
+  <meta name="keywords" content="Тірський Данило, ІО-45, HTML5, JavaScript, DOM">
+  <meta name="description" content="Лабораторна робота №4: сторінка ЛР №1, доповнена style.css і script.js">
+  <title>Тірський Данило Станіславович, ІО-45, ЛР №4, варіант 4</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- 1 -->
-  <h1 id="el-1">Тірський Данило Олександрович</h1>
-  <!-- 2 -->
-  <p id="el-2">Група: ІО-45, Варіант: 4</p>
-  <!-- 3 -->
-  <p id="el-3">Місце народження: м. Київ</p>
-  <!-- 4 -->
-  <p id="el-4">Освіта: КПІ ім. Ігоря Сікорського</p>
-  <!-- 5-й елемент: пошук через getElementById() -->
-  <p id="target-id">Хобі та інтереси: програмування, веброзробка, спорт</p>
-  <!-- 6-й елемент: пошук через querySelector() -->
-  <p class="target-qs">Улюблені фільми та книги: наукова фантастика, технології</p>
 
+  <!-- Код ЛР №1, доповнений файлами style.css і script.js -->
+  <!-- 1 -->
+  <h2>Тірський Данило Станіславович</h2>
+
+  <!-- 2 -->
+  <p>Дата і місце народження: 01.09.2007, місто Київ.</p>
+
+  <!-- 3 -->
+  <p>Освіта: школа — IT STEP School; університет — КПІ ім. Ігоря Сікорського, ФІОТ, група ІО-45.</p>
+
+  <!-- 4 -->
+  <ul>
+    <li>Читання</li>
+    <li>Перегляд фільмів</li>
+    <li>Бокс</li>
+  </ul>
+
+  <!-- 5-й елемент: (4 mod 10) + 1 = 5, пошук через getElementById() -->
+  <ol id="target-id" class="clickable">
+    <li>Великий Гетсбі</li>
+    <li>Маленький Принц</li>
+    <li>1984</li>
+  </ol>
+
+  <!-- 6-й елемент: наступний, пошук через querySelector() -->
+  <p class="target-qs clickable">Київ — велике та гарне місто над Дніпром з багатою історією, парками та цікавою архітектурою.</p>
+
+  <!-- 7: фото міста з посиланням на сайт міста -->
   <div class="gallery-block">
-    <div id="image-container">
-      <img id="main-image" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Пейзаж">
-    </div>
+    <a id="city-link" href="https://kyivcity.gov.ua/">
+      <img id="main-image" src="kyiv.jpg" alt="Київ">
+    </a>
 
     <div class="controls">
       <button type="button" id="btn-add">Додати</button>

@@ -15,14 +15,14 @@ if (sixthElement) {
 }
 
 // Завдання 2: Керування зображенням (Додати, Збільшити, Зменшити, Видалити)
-const imageContainer = document.getElementById("image-container");
+const cityLink = document.getElementById("city-link");
 const btnAdd = document.getElementById("btn-add");
 const btnZoomIn = document.getElementById("btn-zoom-in");
 const btnZoomOut = document.getElementById("btn-zoom-out");
 const btnRemove = document.getElementById("btn-remove");
 
-const IMAGE_SRC = "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80";
-const DEFAULT_WIDTH = 360;
+const IMAGE_SRC = "kyiv.jpg";
+const DEFAULT_WIDTH = 500;
 const STEP = 60;
 const MIN_WIDTH = 120;
 const MAX_WIDTH = 900;
@@ -35,14 +35,14 @@ function createImageElement() {
   const img = document.createElement("img");
   img.id = "main-image";
   img.src = IMAGE_SRC;
-  img.alt = "Пейзаж";
+  img.alt = "Київ";
   img.style.width = `${DEFAULT_WIDTH}px`;
   return img;
 }
 
 btnAdd.addEventListener("click", () => {
   if (!getCurrentImage()) {
-    imageContainer.appendChild(createImageElement());
+    cityLink.appendChild(createImageElement());
   }
 });
 
